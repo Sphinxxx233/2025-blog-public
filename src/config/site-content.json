@@ -1,8 +1,8 @@
 {
 	"meta": {
-		"title": "YYsuni",
-		"description": "YYsuni 的个人博客，记录前端开发、探索、笔记。前端 UI 更新代码仓库。",
-		"username": "Suni"
+		"title": "哲小站",
+		"description": "哲小站的个人博客，记录开发、探索与笔记。",
+		"username": "YYZ"
 	},
 	"theme": {
 		"colorBrand": "#2fcbe7",
@@ -45,7 +45,7 @@
 		{
 			"id": "github",
 			"type": "github",
-			"value": "https://github.com/yysuni",
+			"value": "https://github.com/Sphinxxx233",
 			"label": "Github",
 			"order": 3
 		},
